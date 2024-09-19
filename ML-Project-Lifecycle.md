@@ -33,3 +33,43 @@ ML Systems  = Code + Data
 The error analysis can tell you how improve your data to have a better model performance. 
 We don´t need always have more data to have a better accuracy of the model, but with the error analysis we can see what. data we can change to perform better. 
 
+
+# Deployment
+
+## Key challenges 
+#### ML Issues
+Concept drift or data drift (Data changes)
+    - Gradual change
+    - Sudden shock
+
+An example of concept drift is:
+x = houses sizes
+y = houses prices
+
+Over time the houses get more expensive, and the same house size will have a higher price such as the big house. 
+
+An example of data drift: 
+Suddenly people start building larges or smaler houses and the input distribution of the  size x houses  changes over time.
+
+So when deploying a ML System, one of the most important task will be often make sure that you detect and manage any changes both in concept drift (when the concept of x and y changes) or data drift (when the concept of x changes, even that the distribution of y does not change). 
+
+
+#### Software engineering issues 
+
+### Checklist questions to help to manage software engineering issues:
+1. Do you need real time predictions or batch predictions?
+2. Does your prediction system runs in the cloud or edge/Browser(cars, mobile, factories)?
+3. Compute resources (CPU, GPU, memory)
+    - Sometimes the prediction system sometimes must have same resources used for training, or we should compress or reduce the training complexity.
+3. Latency, Throughput (QPS - Query per second) 
+    - If we have a goal to have 1000 QPS we must make sure that we have the computer resources to do that. 
+4. Logging
+    - Is good log most data possible for analysis and review or for provide more data for training in the future
+5. Security and privacy
+  
+First deployment of the model is only 50% of the work, the second part of the work is just starting after the deployment theres a lot of work to feed the data back and maybe update the model.
+
+
+## Deployment Patterns
+## Monitoring
+## Pipeline Monitoring
