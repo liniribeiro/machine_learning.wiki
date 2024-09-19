@@ -37,7 +37,7 @@ We don´t need always have more data to have a better accuracy of the model, but
 # Deployment
 
 ## Key challenges 
-#### ML Issues
+### ML Issues
 Concept drift or data drift (Data changes)
     - Gradual change
     - Sudden shock
@@ -54,9 +54,9 @@ Suddenly people start building larges or smaler houses and the input distributio
 So when deploying a ML System, one of the most important task will be often make sure that you detect and manage any changes both in concept drift (when the concept of x and y changes) or data drift (when the concept of x changes, even that the distribution of y does not change). 
 
 
-#### Software engineering issues 
+### Software engineering issues 
 
-### Checklist questions to help to manage software engineering issues:
+**Checklist questions to help to manage software engineering issues:**
 1. Do you need real time predictions or batch predictions?
 2. Does your prediction system runs in the cloud or edge/Browser(cars, mobile, factories)?
 3. Compute resources (CPU, GPU, memory)
@@ -71,5 +71,7 @@ First deployment of the model is only 50% of the work, the second part of the wo
 
 
 ## Deployment Patterns
+
+
 ## Monitoring
 ## Pipeline Monitoring
