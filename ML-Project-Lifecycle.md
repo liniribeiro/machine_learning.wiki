@@ -11,7 +11,7 @@
     - how long it will take to complete the project
 
 
-# [[Data iteration]]
+# [[Data]]
 
 1. Define the data: 
    - What data will be used?
