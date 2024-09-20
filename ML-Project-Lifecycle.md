@@ -72,6 +72,75 @@ First deployment of the model is only 50% of the work, the second part of the wo
 
 ## Deployment Patterns
 
+Common deployment cases: 
+- New product/capability 
+- Automate, assist with manual task 
+- Replace previous ML system
+
+Key ideas: 
+- Gradual ramp up with monitoring
+- rollback
+ 
+
+Example: 
+
+**Shadow mode**
+ML systems shadows the human and runs in parallel
+ML systems output not used for any decision this phase 
+Used to check if the algorithm predictions are accurate and use that to decide if we will allow the ML system make predictions.
+
+**Canary deployment**
+Roll out to small fraction of traffic initially 
+Monitor system ramp up traffic gradually 
+Helps you to stop problems very quick
+
+**Blue green deployment**
+Old version of your software is called the blue version
+And the new version is called green version
+Router switch the traffic over for the greeen
+
+Easy to enable rollback 
+
+#### Degrees of automation
+- Human only
+- Shadow mode
+- AI assistance
+- Partial automation
+- Full automation 
+
 
 ## Monitoring
+
+##### Monitoring dashboard
+- Server load
+- Fraction of non-null output
+- Fraction of missing input values
+
+1. Brainstorm the things that could go wrong
+2. Brainstorm a few  metrics that will detect the problem 
+
+**Examples (Speech recognition):**
+- Software metrics:
+    - Memory, compute, latency, throughput, server load
+- Input metrics (x):
+    - Avg input length, input volume, num of missing values, avg image brightness,
+- Output metrics (y):
+    - time return null, times user re-do search, times user switch to typing, CTR
+
+ML modeling and deployment are an iterative work
+![Screenshot 2024-09-20 at 08 49 08](https://github.com/user-attachments/assets/6ee194fd-89f5-4f96-8ec9-98706b5cdf9b)
+
+- Set thresholds for alarms 
+- Adapt the metrics over time
+
+**Model maintenance **
+- Manual retraining
+- Automatic retraining
+Is only by monitoring the system that we can spot if theres a problem and go back to get more data to update our model to improve our system performance. 
+
+
 ## Pipeline Monitoring
+
+- software metrics
+- input and output metrics
+
