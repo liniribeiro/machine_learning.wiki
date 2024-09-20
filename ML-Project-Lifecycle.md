@@ -75,7 +75,7 @@ Baselines helps to indicate what might be possible.
 - Try to overfit a small training dataset before training on a large one
 
 
-### Error analysis and performance auditing
+## Error analysis and performance auditing
 
 Examine and tag examples -> propose tags
 Visual inspection example:
@@ -94,6 +94,45 @@ Useful metrics for tags:
 - Hoe much room for improvement is there on data with that tag?
 
 **Segment the data into different categories and use questions like the above to try to decide what prioritize to work on.**
+
+##### Prioritizing what to work on
+
+Decide on most important categories to work on based on:
+- how much room for improvements there is
+- how frequently that category appears
+- how easy is to improve accuracy in that category
+- how important is to improve in that category
+
+Adding/improving data for specific categories
+
+For categories that you want to prioritize:
+- Collect more data
+- Use data augmentation to get more data
+- Improve label accuracy/data quality
+
+
+#### Skewed datasets (distorcidos)
+
+Combining precision + recall is one metric used for many applications, calculating F1 to know what model has best performance.
+
+F1 also can help you to identify were to work on.
+
+
+##### Performance auditing
+Performance auditing before push model to production can help to catch problems.
+
+**Auditing framework**
+
+Check for fairness, accuracy and other problems.
+1. Brainstorm the ways the system might go wrong
+    - Performance on subset of data
+    - how common are the errors
+    - Performance on rare classes
+2. Establish metrics to assess performance against there issues on appropriate slices of data
+3. Get business/product owner buy-in. 
+
+ps: tensorflow model analysis 
+
 
 
 # Deployment
