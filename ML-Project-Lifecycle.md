@@ -18,7 +18,7 @@
    - Is the data labeled consistently?
    - Must do a pre-processing to collect and treat the data?
 
-# Modeling
+# [[Modeling]]
 
 3 key inputs that goes into training a machine learning models are:
  - Code (algorithm/model)
@@ -37,3 +37,5 @@ We don´t need always have more data to have a better accuracy of the model, but
 
 # [[Deployment]]
 
+Deploy in production
+Monitor and maintain the system
