@@ -11,7 +11,7 @@
     - how long it will take to complete the project
 
 
-# [Data](https://github.com/liniribeiro/mlops/wiki/Data%E2%80%90centric-AI-development)
+# [Data](https://github.com/liniribeiro/mlops/wiki/Data-Iteration)
 
 1. Define the data: 
    - What data will be used?
