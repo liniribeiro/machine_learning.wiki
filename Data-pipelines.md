@@ -14,7 +14,6 @@ Production phase:
  - Ex: tensorflow, transform, apache beam, airflow
 
 
-## Meta-data, data provenance and lineage
 
 Data pipeline example:
 ![Screenshot 2024-09-22 at 12 38 32](https://github.com/user-attachments/assets/f3bf6bc2-5b6a-4f1d-9927-901c8cc81e73)
@@ -34,7 +33,14 @@ Useful for:
  - Keep track of data provenance 
 
 
-## Balanced train/dev/test splits 
+## Scoping
+
+Define Project
+- What project should we work on?
+- What are the metrics for success?
+- What are the resources needed? (Data, time, people)
+
+## Scoping process
  
 
 
