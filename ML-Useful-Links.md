@@ -1,1 +1,2 @@
 - [ML Use cases](https://en.wikipedia.org/wiki/Machine_learning#Applications)
+- [O'reilly hands on](https://github.com/ageron/handson-ml2)
