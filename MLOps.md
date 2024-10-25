@@ -1,10 +1,6 @@
 # MLOps (Machine Learning Operations)
 
-MLOps is an emerging discipline and comprises a set of tools and principles to support progress through the ML project lifecycle, especially the  steps:
-- Deployment
-- Modeling
-- Data
-
+MLOps is an emerging discipline and comprises a set of tools and principles to support progress through the ML project lifecycle, especially the  steps Deployment, Modeling and Data
 
 - [ML Project Lifecycle](https://github.com/liniribeiro/machine_learning/wiki/ML-Project-Lifecycle/_edit)
 - [Data definition](https://github.com/liniribeiro/machine_learning/wiki/Data-definition)
