@@ -5,3 +5,4 @@ Welcome to my ML wiki!
 - [[Useful Links]]
 - [[ML Concepts]]
 - [[ML Project Lifecycle]]
+- [[ML Project Checklist]]
