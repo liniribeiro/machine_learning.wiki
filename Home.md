@@ -1,8 +1,15 @@
 Welcome to my ML wiki!
 
-- [[Home]]
-- [[MLOPS]]
-- [[Useful Links]]
+## [[Home]]
+
+
+## Machine Learning
+
 - [[ML Concepts]]
+
 - [[ML Project Lifecycle]]
+
 - [[ML Project Checklist]]
+
+## [[MLOPS]]
+## [[Useful Links]]
