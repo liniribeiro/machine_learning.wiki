@@ -11,7 +11,7 @@
     - how long it will take to complete the project
 
 
-# [Data](https://github.com/liniribeiro/mlops/wiki/Data-Iteration)
+# [Data](https://github.com/liniribeiro/machine_learning/wiki/Data-definition)
 
 1. Define the data: 
    - What data will be used?
