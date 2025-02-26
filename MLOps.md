@@ -9,3 +9,6 @@ MLOps is an emerging discipline and comprises a set of tools and principles to s
 - [Modeling - Data Iteration](https://github.com/liniribeiro/machine_learning/wiki/Modeling-%E2%80%90-Data-Iteration)
 - [Deployment](https://github.com/liniribeiro/machine_learning/wiki/Deployment)
 
+---
+
+- AWS AI Products
