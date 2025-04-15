@@ -1,9 +1,12 @@
 **Machine Learning Algorithm:**
 A set of instructions that a computer follows to learn from data and make predictions or decisions.
+
 **Block Processing:**
 A technique where data is processed in smaller, manageable chunks rather than the entire dataset at once. This can improve efficiency and memory usage.
+
 **5 ml (or units):**
 In this context, "5 ml" likely refers to a specific data chunk size, where each chunk contains 5 units of data. This size can be adjusted based on the specific application and dataset.
+
 **Algorithm:**
 The specific machine learning algorithm used will depend on the task. Some algorithms that could be used in this context include:
 - Decision Tree: A tree-like model that can be used for classification or regression.
