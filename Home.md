@@ -11,5 +11,7 @@ Welcome to my ML wiki!
 
 - [[ML Project Checklist]]
 
+- [[Algorithms and Techniques]]
+
 ## [[MLOPS]]
 ## [[Useful Links]]
