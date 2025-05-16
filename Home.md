@@ -21,5 +21,6 @@ Welcome to my ML wiki!
 - [Modeling - Data Iteration](https://github.com/liniribeiro/machine_learning/wiki/Modeling-%E2%80%90-Data-Iteration)
 - [Deployment](https://github.com/liniribeiro/machine_learning/wiki/Deployment)
 
+## [[Product Management for AI]]
 
 ## [[Useful Links]]
