@@ -46,8 +46,28 @@ We should build tests
 ## Ml Pipeline Checklist
 
 [] Is the code versioned
+
 [] Is the data versioned ([DVC](https://dvc.org/) is a popular tool for data version) 
+
 [] Train Model 
+
 [] Save Model 
+
 [] Create Data Profile 
+
 [] Record the exact version of the training data [Data versioning for reproducibility]
+...
+
+## Feature Stores 
+Its a type of database, which stores data prepared specifically for ML models. 
+Advanced feature stores are implemented as dual-databases, one for grabbing the training data and the other for making predictions. 
+They help us to improve efficiency and consistency by allowing us to build a feature once, then reuse for different models. 
+
+
+## Model build Pipelines 
+
+A model pipeline is a term we use for a machine learning model which executes a sequence of data processing steps, like cleaning and feature extraction. 
+The model BUILD pipeline is an automated workflow that, at the very least, loads a model or a model pipeline and the training dataset then trains the model and saves it for further use.
+So, we can easily set up SOME model build pipeline, but to create one deserving of an **MLOps seal of approval**, it also needs to enable and facilitate deployment, reproducibility, monitoring, and CI/CD integration.
+
+![Screenshot 2025-05-16 at 15 49 28](https://github.com/user-attachments/assets/cc27e130-ae85-4f88-96e0-fcaa53cafe84)
