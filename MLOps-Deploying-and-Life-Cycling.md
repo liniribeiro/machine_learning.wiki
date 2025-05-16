@@ -25,7 +25,7 @@ _**Transparency**_ means theres no dilemma how we go from code + raw data to the
 
 ### Input Data validation
 Data profiles expectations -> validating the user input data
-
+[great_expectations](https://github.com/great-expectations/great_expectations) 
 
 ### Monitoring
 One Concern is Performance deterioration: minimum requirement are log inputs and outputs of the model 
@@ -43,3 +43,11 @@ We should build tests
 - deployment tests 
 
 
+## Ml Pipeline Checklist
+
+[] Is the code versioned
+[] Is the data versioned ([DVC](https://dvc.org/) is a popular tool for data version) 
+[] Train Model 
+[] Save Model 
+[] Create Data Profile 
+[] Record the exact version of the training data [Data versioning for reproducibility]
