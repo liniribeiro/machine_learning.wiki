@@ -22,6 +22,13 @@ _**Transparency**_ means theres no dilemma how we go from code + raw data to the
 ### Reproducibility
 **_Reproducibility_** means recreating the  exact model simple and straightforward 
  > Bonus points: log experiments in metadata store, so the future maintainers don't re-invent the wheel 
+Reproducibility increase trust because it proves that we can control our model production process to the finest level of detail. 
+The keys to ensuring reproducibility are:
+- code versioning
+- data versioning 
+- Record this into the model metadata 
+- monitoring: constantly checking if the model is behaving as expected. An important part in creating these expectations is called data profiling. 
+![Screenshot 2025-05-16 at 15 58 26](https://github.com/user-attachments/assets/308de12a-4dc8-44f9-a53b-04f69347f987)
 
 ### Input Data validation
 Data profiles expectations -> validating the user input data
@@ -67,7 +74,12 @@ They help us to improve efficiency and consistency by allowing us to build a fea
 ## Model build Pipelines 
 
 A model pipeline is a term we use for a machine learning model which executes a sequence of data processing steps, like cleaning and feature extraction. 
+
 The model BUILD pipeline is an automated workflow that, at the very least, loads a model or a model pipeline and the training dataset then trains the model and saves it for further use.
+
 So, we can easily set up SOME model build pipeline, but to create one deserving of an **MLOps seal of approval**, it also needs to enable and facilitate deployment, reproducibility, monitoring, and CI/CD integration.
 
 ![Screenshot 2025-05-16 at 15 49 28](https://github.com/user-attachments/assets/cc27e130-ae85-4f88-96e0-fcaa53cafe84)
+
+> The model build pipeline should not produce only the model but a complete model package, containing a variety of MLOps-critical artifacts.
+
