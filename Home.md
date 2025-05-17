@@ -22,5 +22,5 @@ Welcome to my ML wiki!
 - [Deployment](https://github.com/liniribeiro/machine_learning/wiki/Deployment)
 
 ## [[Product Management for AI]]
-
+- [[🧠 Machine Learning Project Plan (End-to-End)]]
 ## [[Useful Links]]
