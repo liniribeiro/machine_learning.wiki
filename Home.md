@@ -23,4 +23,5 @@ Welcome to my ML wiki!
 
 ## [[Product Management for AI]]
 - [[🧠 Machine Learning Project Plan (End-to-End)]]
+- [[🧭 Roadmap to Become a PM for ML Features]]
 ## [[Useful Links]]
