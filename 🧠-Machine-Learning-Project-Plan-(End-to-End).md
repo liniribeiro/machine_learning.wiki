@@ -1,4 +1,3 @@
-# 🧠 Machine Learning Project Plan (End-to-End)
 
 ## 🧭 PHASE 1: Discovery & Problem Definition
 
