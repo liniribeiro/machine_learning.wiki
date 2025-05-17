@@ -43,11 +43,11 @@
 ## 🧪 Phase 3: Experimentation & MLOps (6–12 months)
 
 ### ⚙️ Deepen Technical Awareness
-- [ ] Learn A/B testing for ML (bucket testing, shadow testing)
-- [ ] Understand:
-  - [ ] Model monitoring (latency, accuracy, drift)
-  - [ ] Bias and fairness detection
-  - [ ] Model degradation
+- [x] Learn A/B testing for ML (bucket testing, shadow testing)
+- [x] Understand:
+  - [x] Model monitoring (latency, accuracy, drift)
+  - [x] Bias and fairness detection
+  - [x] Model degradation
 
 ### 🧱 Apply via Projects
 - [ ] Collaborate on a real A/B test for an ML model
