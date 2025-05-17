@@ -2,16 +2,16 @@
 ## 🧩 Phase 1: Strengthen Foundations (0–3 months)
 
 ### 📚 Learn Core ML Concepts
-- [ ] Complete **Andrew Ng's ML Course** (Coursera)
+- [x] Complete **Andrew Ng's ML Course** (Coursera)
 - [ ] Take a **Data Science for PMs** course (Udemy / PMLeague)
 - [ ] Learn about:
-  - [ ] Supervised and unsupervised learning
-  - [ ] Model evaluation (accuracy, precision, recall, F1)
-  - [ ] Data labeling and feature engineering
+  - [x] Supervised and unsupervised learning
+  - [x] Model evaluation (accuracy, precision, recall, F1)
+  - [x] Data labeling and feature engineering
 
 ### 🧰 Learn Tools (Not for coding mastery, just fluency)
-- [ ] Google Colab or Jupyter Notebooks
-- [ ] SQL (SELECT, JOIN, GROUP BY, WINDOW functions)
+- [x] Google Colab or Jupyter Notebooks
+- [x] SQL (SELECT, JOIN, GROUP BY, WINDOW functions)
 - [ ] Pandas & Scikit-learn (basic understanding)
 - [ ] MLFlow or Weights & Biases (intro to tracking experiments)
 
