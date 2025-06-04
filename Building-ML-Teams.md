@@ -40,3 +40,8 @@ High dependency on other teams for deployments, adjustments, and operational sup
 - **Scalability**: New models can be deployed and maintained with less friction.
 - **Autonomy**: The team solves end-to-end problems independently.
 - **Business Alignment**: Models are developed with clear impact on business outcomes.
+
+
+### Useful Links
+- [Assembling an ML team](https://developers.google.com/machine-learning/managing-ml-projects/team) 
+- [How to Build Machine Learning Teams That Deliver](https://neptune.ai/blog/how-to-build-machine-learning-teams-that-deliver)
